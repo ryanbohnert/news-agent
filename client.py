@@ -14,5 +14,5 @@ site1.display_info()
 
 # psuedo code
 # read data from xlsx file
-# build the objects from the data
+# build the objects from the data, several objects
 # push the data to the database
