@@ -3,6 +3,7 @@ class SourceSites:
         self.url = url
         self.category = category
         self.frequency = frequency
+        self.requested_by = requested_by
 
     def set_url(self, url):
         self.url = url
