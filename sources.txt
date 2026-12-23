@@ -1,0 +1,3 @@
+URL|Category|Frequency|Requested_By
+https://www.supplychainbrain.com|Supply Chain|Daily|rb9594
+https://www.wired.com|AI|Hourly|mg946u
